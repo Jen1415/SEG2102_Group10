@@ -1,0 +1,4 @@
+configuration,measure,value
+non_unique_index,insert_10k_seconds_median,0.0697
+unique_index,insert_10k_seconds_median,0.0922
+unique_index,duplicate_order_id_insert,REJECTED code=11000

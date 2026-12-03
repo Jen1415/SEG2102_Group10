@@ -1,0 +1,16 @@
+size,query,best_config,best_median_ms,speedup_vs_none,index_mb,insert_overhead_pct
+100k,Q1_user_eq,single,0.528,50.3,0.6,46.2
+100k,Q2_cat_status_price,compound,0.593,47.6,1.8,52.8
+100k,Q3_text,text,1.755,n/a,16.9,679.5
+100k,Q4_user_range,single,1.082,30.4,0.6,46.2
+100k,Q5_active_price,partial,0.657,42.2,0.2,3.8
+1m,Q1_user_eq,single,0.559,447.5,6.8,45.3
+1m,Q2_cat_status_price,compound,1.493,185.2,17.6,74.1
+1m,Q3_text,text,13.227,n/a,127.3,3134.2
+1m,Q4_user_range,single,1.022,303.2,6.8,45.3
+1m,Q5_active_price,partial,2.924,94.7,1.5,14.6
+5m,Q1_user_eq,single,0.572,2307.8,34.5,97.1
+5m,Q2_cat_status_price,compound,4.145,337.9,88.5,143.8
+5m,Q3_text,text,52.812,n/a,528.7,8731.2
+5m,Q4_user_range,single,1.305,1239.0,34.5,97.1
+5m,Q5_active_price,partial,11.679,122.1,5.3,5.2

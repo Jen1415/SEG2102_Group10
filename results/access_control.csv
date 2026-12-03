@@ -1,0 +1,8 @@
+action_as_bench_user,result,detail
+insert into bench.access_test,ALLOWED,
+create index on bench.access_test,ALLOWED,
+read bench.access_test,ALLOWED,
+insert into other_db.test,DENIED,code=13 Unauthorized
+read other_db.test,DENIED,code=13 Unauthorized
+create user in bench,DENIED,code=13 Unauthorized
+unauthenticated read of bench.orders_100k,DENIED,code=13 Unauthorized
